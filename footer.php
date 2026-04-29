@@ -1,0 +1,1 @@
+<center style="color:white; font-size: 14px;background-color: #545454; padding: 15px;margin-top: 20px;">&copy; 2023 Your Company. All rights reserved.</center>
